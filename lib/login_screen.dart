@@ -31,7 +31,7 @@ class LoginScreen extends StatelessWidget {
                 ),
                 const SizedBox(height: 5),
                 const Text(
-                  "Energy Saver App",
+                  "Energy Planner App",
                   style: TextStyle(color: Colors.white70, fontSize: 16),
                 ),
                 const SizedBox(height: 40),
@@ -47,7 +47,7 @@ class LoginScreen extends StatelessWidget {
                   style: ElevatedButton.styleFrom(
                     minimumSize: const Size(double.infinity, 50),
                     backgroundColor: Colors.white,
-                    foregroundColor: Colors.deepPurple,
+                    foregroundColor: Colors.deepPurpleAccent,
                     shape: RoundedRectangleBorder(
                       borderRadius: BorderRadius.circular(12),
                     ),

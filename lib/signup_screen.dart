@@ -30,7 +30,7 @@ class SignupScreen extends StatelessWidget {
                 ),
                 const SizedBox(height: 5),
                 const Text(
-                  "Create your Energy Saver account",
+                  "Create your Energy Planner account",
                   style: TextStyle(color: Colors.white70, fontSize: 16),
                 ),
                 const SizedBox(height: 40),

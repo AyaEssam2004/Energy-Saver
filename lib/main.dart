@@ -1,3 +1,4 @@
+import 'package:energy_saver/main_navigation.dart';
 import 'package:flutter/material.dart';
 import 'package:energy_saver/login_screen.dart';
 import 'package:energy_saver/signup_screen.dart';
@@ -29,8 +30,8 @@ class EnergySaverApp extends StatelessWidget {
       routes: {
         '/login': (context) => const LoginScreen(),
         '/signup': (context) => const SignupScreen(),
-        '/setup': (context) => const SetupInfoScreen(),
-        '/home': (context) => const HomeScreen(),
+        '/setup': (context) => const SetupScreen(),
+        '/home': (context) => const MainNavigation(),
       },
     );
   }
